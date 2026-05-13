@@ -1,0 +1,8 @@
+{
+  "name": "hollon-live-plugin-smoke",
+  "version": "0.0.1",
+  "description": "Temporary public plugin fixture for Hollon live import validation.",
+  "agents": ["./agents/live-plugin-smoke.md"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
